@@ -6,13 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		351ACBC92E500E4B00D8A3F1 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 351ACBC72E500E4B00D8A3F1 /* Localizable.strings */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		351ACBC82E500E4B00D8A3F1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		351ACBCA2E500E8800D8A3F1 /* es-419 */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es-419"; path = "es-419.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		355642F22E4184E000415F2C /* holamundo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = holamundo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		351ACBC52E50090A00D8A3F1 /* Exceptions for "holamundo" folder in "holamundo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 355642F12E4184E000415F2C /* holamundo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		355642F42E4184E000415F2C /* holamundo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				351ACBC52E50090A00D8A3F1 /* Exceptions for "holamundo" folder in "holamundo" target */,
+			);
 			path = holamundo;
 			sourceTree = "<group>";
 		};
@@ -29,9 +48,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		351ACBC62E500E1D00D8A3F1 /* resources */ = {
+			isa = PBXGroup;
+			children = (
+				351ACBC72E500E4B00D8A3F1 /* Localizable.strings */,
+			);
+			path = resources;
+			sourceTree = "<group>";
+		};
 		355642E92E4184E000415F2C = {
 			isa = PBXGroup;
 			children = (
+				351ACBC62E500E1D00D8A3F1 /* resources */,
 				355642F42E4184E000415F2C /* holamundo */,
 				355642F32E4184E000415F2C /* Products */,
 			);
@@ -91,6 +119,7 @@
 			knownRegions = (
 				en,
 				Base,
+				"es-419",
 			);
 			mainGroup = 355642E92E4184E000415F2C;
 			minimizedProjectReferenceProxies = 1;
@@ -109,6 +138,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				351ACBC92E500E4B00D8A3F1 /* Localizable.strings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -124,12 +154,25 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		351ACBC72E500E4B00D8A3F1 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				351ACBC82E500E4B00D8A3F1 /* en */,
+				351ACBCA2E500E8800D8A3F1 /* es-419 */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		355642FB2E4184E100415F2C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -194,6 +237,7 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -256,6 +300,8 @@
 				DEVELOPMENT_TEAM = D75S6479XU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = holamundo/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +330,8 @@
 				DEVELOPMENT_TEAM = D75S6479XU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = holamundo/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
